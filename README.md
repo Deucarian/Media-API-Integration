@@ -1,6 +1,6 @@
-# Deucarian Media API Integration
+# KernKit Media API Integration
 
-Adapters connecting Deucarian API transport to Deucarian Media loaders.
+Adapters connecting KernKit API transport to KernKit Media loaders.
 
 Current package version: `0.1.1`
 
@@ -25,5 +25,5 @@ Development:
 ```
 
 The canonical architecture standard is maintained by the
-[Deucarian Package Registry](https://github.com/Deucarian/Package-Registry/blob/main/ARCHITECTURE.md).
+[KernKits Package Registry](https://github.com/Deucarian/Package-Registry/blob/main/ARCHITECTURE.md).
 

@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.media.api-integration",
-  "displayName": "Deucarian Media API Integration",
+  "displayName": "KernKit Media API Integration",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
