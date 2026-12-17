@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.media.api-integration",
   "version": "0.1.1",
-  "displayName": "Deucarian Media API Integration",
-  "description": "Deucarian API adapters for typed Media texture, text, and byte loading.",
+  "displayName": "KernKit Media API Integration",
+  "description": "KernKit API adapters for typed Media texture, text, and byte loading.",
   "unity": "2021.3",
   "author": {
     "name": "Deucarian"
